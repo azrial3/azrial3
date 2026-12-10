@@ -13,7 +13,7 @@ I am an undergraduate Accounting student at a university in Yogyakarta, interest
 
 ## 🚀 Tech Stack
 
-- **Languages & Tools:** Python, VBA/Apps Script.
+- **Languages & Tools:** JavaScript, HTML, CSS.
 - **Data Science:** SPSS, Stata, SmartPLS, Microsoft Excel (Expert), Google Sheets.
 - **Tax:** Coretax.
 - **Interests:** Financial Modeling, Blockchain, Fintech, & Data Scraping.
@@ -23,3 +23,8 @@ I am an undergraduate Accounting student at a university in Yogyakarta, interest
 ![Azrial's GitHub stats](https://github-stats-extended.vercel.app/api?username=azrial3&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=azrial3&layout=compact&theme=tokyonight)
 
+## 📫 Get in Touch
+
+- **Focus:** Custom spreadsheet systems for accounting and small business bookkeeping.
+
+*"Turning complex data into simple, actionable insights."*
