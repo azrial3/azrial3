@@ -1,34 +1,30 @@
-# Hi there, I'm @azrial3 👋
+## Hi there, I'm @azrial3 👋
 
 ### 📊 Accounting Student | Data Analyst | Excel Specialist | Web3 Enthusiast
 
-Saya adalah mahasiswa S1 Akuntansi di salah satu universitas yang ada di Yogyakarta yang memiliki ketertarikan mendalam pada integrasi antara dunia keuangan konvensional dengan teknologi modern.
+I am an undergraduate Accounting student at a university in Yogyakarta, interested in how conventional finance connects with modern technology. I build spreadsheet systems, work with research data, and explore digital tools for accounting and taxation.
 
----
+## 🛠️ What I Do
 
-### 🛠️ What I Do:
-- **Financial Automation:** Membangun sistem akuntansi otomatis menggunakan Excel & Google Sheets (Sistem Inventaris FIFO, Template Laporan Keuangan, dll).
-- **Data Analysis:** Mengolah data menggunakan **SPSS**, **Excel**, dan **Python** untuk riset akuntansi dan pasar modal.
-- **Web3 & Blockchain:** Menjelajahi ekosistem Web3, integrasi wallet, dan keamanan aset digital.
-- **Digital Entrepreneurship:** Mengelola **NobuXcel**.
+- **Financial Automation:** Building automated accounting systems with Excel and Google Sheets, including FIFO inventory systems and financial report templates.
+- **Accounting Research & Data Analysis:** Processing accounting and capital market data with SPSS, Stata, SmartPLS, Excel, and Python.
+- **Tax Tools:** Working with Indonesian tax administration through Coretax and building practical tax calculators.
+- **Web3 & Blockchain:** Exploring the Web3 ecosystem, wallet integration, and digital asset security.
 
----
+## 🚀 Tech Stack
 
-### 🚀 Tech Stack:
 - **Languages & Tools:** Python, VBA/Apps Script.
-- **Data Science:** SPSS, SmartPLS, Microsoft Excel (Expert), Google Sheets.
+- **Data Science:** SPSS, Stata, SmartPLS, Microsoft Excel (Expert), Google Sheets.
+- **Tax:** Coretax.
 - **Interests:** Financial Modeling, Blockchain, Fintech, & Data Scraping.
 
----
+## 📈 GitHub Stats
 
-### 📈 GitHub Stats:
-![Azrial's GitHub stats](https://github-readme-stats.vercel.app/api?username=azrial3&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=azrial3&layout=compact&theme=tokyonight)
+![Azrial's GitHub stats](https://github-stats-extended.vercel.app/api?username=azrial3&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=azrial3&layout=compact&theme=tokyonight)
 
----
+## 📫 Get in Touch
 
-### 📫 Get in Touch:
-- **Brand:** NobuXcel
-- **Focus:** Jasa Custom Spreadsheet.
+- **Focus:** Custom spreadsheet systems for accounting and small business bookkeeping.
 
 *"Turning complex data into simple, actionable insights."*
